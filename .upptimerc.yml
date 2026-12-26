@@ -17,7 +17,7 @@ sites:
   - name: Site public CoproZen
     slug: site-institutionnel
     url: https://www.coprozen.ma
-    icon: https://www.coprozen.ma/favicon.ico
+    icon: https://www.coprozen.ma/brands/coprozen/favicon-32x32.png
     maxResponseTime: 5000
     expectedStatusCodes:
       - 200
@@ -25,7 +25,7 @@ sites:
   - name: Espace de connexion CoproZen
     slug: application-coprozen
     url: https://www.coprozen.ma/auth/login
-    icon: https://www.coprozen.ma/favicon.ico
+    icon: https://www.coprozen.ma/brands/coprozen/favicon-32x32.png
     maxResponseTime: 5000
     expectedStatusCodes:
       - 200
@@ -33,6 +33,7 @@ sites:
   - name: Services applicatifs CoproZen
     slug: api-coprozen
     url: https://api.coprozen.ma/health/ready
+    icon: https://www.coprozen.ma/brands/coprozen/favicon-32x32.png
     maxResponseTime: 5000
     expectedStatusCodes:
       - 200
@@ -57,8 +58,8 @@ status-website:
 
   name: Statut CoproZen
 
-  logoUrl: https://www.coprozen.ma/coprozen_logo_with_text.png
-  favicon: https://coprozen.ma/favicon.ico
+  logoUrl: https://www.coprozen.ma/brands/coprozen/logo.png
+  favicon: https://www.coprozen.ma/brands/coprozen/favicon.ico
 
   # Le fichier doit exister dans :
   # assets/coprozen-theme.css
@@ -105,7 +106,7 @@ status-website:
     <meta property="og:title" content="Disponibilité des services CoproZen">
     <meta property="og:description" content="Vérifiez la disponibilité des services CoproZen et les incidents en cours.">
     <meta property="og:url" content="https://status.coprozen.ma">
-    <meta property="og:image" content="https://www.coprozen.ma/coprozen_logo_with_text.png">
+    <meta property="og:image" content="https://www.coprozen.ma/brands/coprozen/share.png">
 
   customFootHtml: |
     <div class="coprozen-status-note">
